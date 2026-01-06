@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Chocopiee 🤎</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: url('images/crushed-brown.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Playfair Display', serif;
+  color: #3a2416;
+}
+
+.card {
+  background: rgba(246, 241, 231, 0.95);
+  width: 90%;
+  max-width: 700px;
+  padding: 45px 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 40px rgba(0,0,0,0.4);
+  position: relative;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  color: maroon;
+  font-size: 3rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+}
+
+.signature {
+  margin-top: 25px;
+  font-style: italic;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: maroon;
+  color: ivory;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Teddy sparkle for Page 1 & 7 */
+.sparkle {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 80px;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  0% {opacity: 0.5;}
+  50% {opacity: 1;}
+  100% {opacity: 0.5;}
+}
+
+/* Page 7 image */
+.page img {
+  max-width: 80%;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  display: block;
+  margin: 20px auto;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1>Happy Birthday</h1>
+  <p>my chocopiee 🤎</p>
+  <p>Before anything else…<br>let’s turn the lights on.</p>
+  <img src="images/sparkle.gif" class="sparkle" alt="sparkle">
+  <button onclick="nextPage(2)">Turn the lights on ✨</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h1>A Letter for You</h1>
+  <p><strong>My dearest chocopiee,</strong></p>
+  <p>I’ve been thinking about how to begin this for a while now, because there are so many
+    things I want to tell you, and somehow words still feel smaller than what I feel for you.
+    But maybe that’s okay. Maybe love doesn’t need perfect sentences — it just needs honesty.</p>
+  <p>Talking to you has slowly become one of the most important parts of my day.
+    There’s something about you that makes everything feel lighter.
+    Even on days when I’m tired, distracted, or overwhelmed, the moment I talk to you,
+    something inside me settles. It feels natural. It feels safe. It feels like I can just be myself without explaining or pretending.</p>
+  <p>I love the way our conversations flow — the serious ones, the silly ones,
+    the quiet ones where nothing special is happening.
+    I love hearing about your day, your thoughts, the little things you notice.
+    Sometimes I catch myself smiling at my phone like an idiot,
+    just because it’s you. And I don’t even try to stop it anymore.</p>
+  <p>Loving you from a distance hasn’t been easy, but it has been real.
+    Distance taught me how much presence you have in my life even when you’re not physically here.
+    You exist in my routines, in my thoughts, in the way I look forward to things.
+    You’ve become someone I mentally reach for without thinking.</p>
+  <p>You are incredibly precious to me. Not in a fragile way — but in a way that makes me careful with you.
+    With your feelings. With your heart. With the trust you place in me. I don’t take that lightly, not even for a second.
+    You matter to me more than I can properly put into words.</p>
+  <p>Somewhere along the way, I forgot what my life felt like before you were in it.
+    Not because I lost myself — but because you became part of me.
+    Part of how I think, how I feel, how I imagine my days.
+    Life didn’t stop before you, but it definitely feels more alive with you in it.</p>
+  <p><strong>I want you to know this clearly, without any exaggeration or fancy lines:</strong></p>
+  <p>I could never, ever intentionally hurt you.
+    The idea of being careless with your heart feels wrong to me.
+    Loving you makes me want to protect your peace, not disturb it.
+    I want to be someone you feel safe with — emotionally, mentally, completely.</p>
+  <p>Even on days when I don’t say it enough, even when distance makes things hard,
+    my love for you doesn’t waver. It grows quietly, steadily, in ways that don’t need constant proof.
+    It’s there in my patience, in my concern, in the way I choose you every day even when things aren’t perfect.</p>
+  <p>On your birthday, I don’t just celebrate the day you were born.
+    <br>I celebrate you. <br>Your softness. <br>Your strength. <br>The way you exist so genuinely in a world that isn’t always gentle.</p>
+  <p>I wish I could be there to look at you and say all of this out loud.
+    But until distance stops being a thing, let this letter do what my arms can’t.
+    Let it remind you how loved you are, how valued you are, and how deeply you matter to me.</p>
+  <p>Happy Birthday, my chocopiee.
+    <br>Thank you for being you.
+    <br>Thank you for letting me love you.</p>
+  <p class="signature">Always yours — in distance, in closeness, in everything,<br>— your bubu 🤎</p>
+  <button onclick="nextPage(3)">Turn the page 🤎</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <h1>How You Make Me Feel</h1>
+  <p>You make me feel like I’m on top — like I’m the most precious, the most loved.</p>
+  <p>I know you told me not to cry, but I couldn’t. I was just too happy to hold it in.
+    My heart felt too full, and the only way it knew how to express it was through tears.</p>
+  <p>Right now, all I want is to hug you. I’m missing you so much. I wish you were here,
+    so we could celebrate your birthday together.</p>
+  <p>Everyone came and surprised you, and I’m happy you felt loved. But at the same time,
+    it feels incomplete without me being there with you.</p>
+  <p>I’m really grateful to have you. Truly. The way you love me — no one ever has.</p>
+  <p>Your love feels like a dream. Like a soft wind touching your face when you suddenly open a window.
+    Like warm sunshine in winters. Like a shadow in hot summers.</p>
+  <p>I can’t promise to love you perfectly, but I can promise this — I will love you endlessly.</p>
+  <button onclick="nextPage(4)">Turn the page 🤎</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+  <h1>Why You’re Precious to Me</h1>
+  <p>You’re precious to me in ways that don’t need reasons or explanations.
+    It’s not about what you do or how you are on certain days — it’s about who you are.
+    Your presence alone makes something inside me feel calm,
+    like I don’t need to guard myself or pretend to be stronger than I am.</p>
+  <p>I love making you smile. I love knowing that even for a moment,
+    I can be the reason your day feels lighter. Your smile feels like a reward I never get tired of chasing,
+    not because I have to — but because I genuinely want to.</p>
+  <p>There’s a kind of safety I feel with you that I’ve never really known before.
+    A quiet kind. One that doesn’t ask questions or demand perfection.
+    Just knowing you’re there makes me feel grounded,
+    like no matter how loud the world gets, I have a place where I belong.</p>
+  <p>You are deeply valued by me. Your feelings matter. Your heart matters.
+    The trust you give me matters. I’m careful with all of it, because loving you isn’t something I take lightly.</p>
+  <p>You are loved — not conditionally, not temporarily, not only on good days.
+    You are loved in your softness, in your emotions, in your presence, in simply existing the way you do.</p>
+  <p>I don’t need a reason to love you. I love you. And that’s more than enough.</p>
+  <button onclick="nextPage(5)">Turn the page 🤎</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+  <h1>Distance, But Choosing You</h1>
+  <p>Loving you from a distance hasn’t always been easy.
+    There are moments when I wish I could reach out and close the space between us without thinking twice.
+    Days when I miss you more than words can explain.</p>
+  <p>But even in the distance, I never feel unsure about you.
+    Because love isn’t measured by how close we stand, but by how consistently we choose each other,
+    even when it takes patience.</p>
+  <p>Every day, I choose you. In the waiting. In the longing.
+    In the quiet moments when I wish things were simpler.
+    I choose you not because it’s easy, but because it’s real.</p>
+  <p>Distance hasn’t weakened what I feel — it has shown me how deeply rooted it is.
+    You’re present in my thoughts, in my routines, in the way I imagine the future.</p>
+  <p>One day, this distance will just be a memory.
+    But until then, I’ll keep choosing you — with patience, with care, with the same love that started all of this.</p>
+  <button onclick="nextPage(6)">Turn the page 🤎</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page" id="page6">
+  <h1>A Promise to You</h1>
+  <p>I want you to know that my love for you is intentional.
+    I never want to be the reason you feel hurt, unloved, or unsafe.
+    Your heart matters too much to me.</p>
+  <p>I promise to put in effort every single day — to listen to you, to understand you,
+    and to choose patience and love, even when things aren’t easy.</p>
+  <p>I promise to love you till my last breath,
+    to try my best to make you smile every day,
+    and to always show up for you — in words, in actions, in presence.</p>
+  <p>I’m not just saying this to sound good. I mean every word with my whole heart.
+    This is my promise to you.</p>
+  <button onclick="nextPage(7)">Turn the last page 🤎</button>
+</div>
+
+<!-- PAGE 7 -->
+<div class="page" id="page7">
+  <h1>Always You</h1>
+
+  <!-- Her photo -->
+  <div>
+    <img src="images/her-photo.jpg" alt="Chocopiee">
+  </div>
+
+  <!-- Love text -->
+  <p>If love had a place,<br>it would feel like you.</p>
+  <p>In every version of my tomorrow,<br>there’s you — gently existing,<br>quietly loved.</p>
+  <p>No matter where we are,<br>no matter how far,<br>my heart always knows<br>its way back to you.</p>
+
+  <p class="final-message" style="text-align:center; font-size:1.2rem; margin-top: 15px;">
+    Happy Birthday, my chocopiee.<br>This love is yours — always.
+  </p>
+
+  <h2 style="text-align:center; color: maroon; margin-top: 30px; font-family: 'Great Vibes', cursive;">
+    Happy Birthday Love 💖
+  </h2>
+
+  <p class="signature" style="text-align:center; margin-top: 10px;">
+    — your bubu 🤎
+  </p>
+
+  <img src="images/sparkle.gif" class="sparkle" alt="sparkle">
+</div>
+
+</div>
+
+<script>
+function nextPage(num) {
+  document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+  document.getElementById("page" + num).classList.add("active");
+}
+</script>
+
+</body>
+</html>
